@@ -1,0 +1,7 @@
+echo "# Sibzaminyhosgyar" >> README.md 
+git init 
+git add README.md 
+git commit -m "first commit" 
+git branch -M main 
+git remote add origin https://github.com/mohammadjabbari13650524-glitch/Sibzaminyhosgyar.git
+ git push -u origin main
